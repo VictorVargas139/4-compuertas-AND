@@ -9,12 +9,17 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Four 2 - input AND gates are chained to model a safe machine start .
+Y0 = A AND B ( system enabled ) , Y1 = Y0 AND C ( motor ready ) ,
+Y2 = Y1 AND D ( start ) and Y3 = C AND D ( two - hand control ) .
+The circuit is purely combinational .
 
 ## How to test
 
-Explain how to use your project
+Set the inputs A to D through all 16 combinations and compare
+the outputs Y0 to Y3 with the truth table of the design 
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+A 74 LS08 quad 2 - input AND integrated circuit , a breadboard ,
+switches and LEDs with current - limiting resistors .
